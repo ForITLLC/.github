@@ -1,72 +1,35 @@
-<p align="center">
-  <a href="https://www.forit.io">
-    <img src="https://www.forit.io/images/forit-logo-with-text.png" alt="ForIT" width="300">
+<p>
+  <a href="https://www.forit.io/">
+    <img src="https://www.forit.io/images/forit-logo-with-text.png" alt="ForIT" width="220">
   </a>
 </p>
 
-<h3 align="center">Aviation Technology Leadership | AI-First Integration</h3>
+# ForIT
 
-<p align="center">
-  <a href="https://www.forit.io">Website</a> •
-  <a href="https://www.forit.io/services">Services</a> •
-  <a href="https://www.forit.io/blog">Blog</a> •
-  <a href="https://www.forit.io/contact">Contact</a>
-</p>
+We are the IT and software department for airlines and charter operators. We write software with AI, our engineers review it, and we publish some of it here.
 
----
+[Website](https://www.forit.io/) · [Services](https://www.forit.io/services/) · [Products](https://www.forit.io/products/) · [Blog](https://www.forit.io/blog/) · [Contact](https://www.forit.io/contact/)
 
-## Who We Are
+## Our projects
 
-ForIT provides **Fractional CIO services** for airlines and charter operators. We combine deep aviation expertise (Part 135/121, CARs compliance) with modern AI-powered solutions to transform disconnected technology stacks into unified platforms.
+| Project | What it does | License |
+| --- | --- | --- |
+| [Squelch](https://github.com/ForITLLC/MeetingSquelch) | Mutes your Microsoft Teams call from anywhere on your Mac. [Download](https://github.com/ForITLLC/MeetingSquelch/releases/latest) | GPL-3.0 |
+| [Account Swapper](https://github.com/ForITLLC/AccountSwapper) | Switches between Microsoft Teams accounts on a Mac with a shortcut. Build it from the source. | MIT |
+| [lms-core](https://github.com/ForITLLC/lms-core) | A learning management system for one organization or several. The self-hosting setup has not been tested from start to finish yet. | AGPL-3.0 |
+| [mcp-gateway](https://github.com/ForITLLC/mcp-gateway) | Turns the API operations you choose into tools for AI assistants. Read-only by default. Built on [FastMCP](https://github.com/PrefectHQ/fastmcp). | Apache-2.0 |
+| [tenant-admin-mcp](https://github.com/ForITLLC/tenant-admin-mcp) | Lets an AI assistant administer Microsoft 365 and Azure in several tenants. Not yet run against a live tenant, so start with a test one. | Apache-2.0 |
 
-Currently serving as technology leadership for **Connect Airlines**, **Great North Airlines**, and **WMA Aviation**.
+## Built on someone else's work
 
-## Open Source Integration Tools
+| Project | Original | License |
+| --- | --- | --- |
+| [ForIT Dictate](https://github.com/ForITLLC/for-Dictate) | Our copy of [VoiceInk](https://github.com/Beingpax/VoiceInk) by Prakash Joshi Pax, changed so that speech stays on the Mac. Made for our own staff: source only. | GPL-3.0 |
 
-We build and maintain tools that bridge AI assistants with enterprise systems:
+## Work with us
 
-### MCP Servers (Model Context Protocol)
+- [Open source setup and support](https://www.forit.io/services/open-source-software/): we install, change and look after open source software for operators.
+- [Manual and minimum equipment list writing](https://www.forit.io/services/manual-and-mel-writing/): AI drafts, people review. [Read the case study](https://www.forit.io/blog/project-moonshot-mel-automation/).
+- [Electronic flight bag program](https://www.forit.io/services/electronic-flight-bag-program/): one person can approve or reject each app update, the other pilots get it overnight, and emails keep the record. [See an example](https://www.forit.io/blog/electronic-flight-bag-automated-app-updates/).
 
-| Repository | Description |
-|------------|-------------|
-| [forit-microsoft-graph](https://github.com/ForITLLC/forit-microsoft-graph) | Lean MCP for Microsoft Graph API with multi-tenant account management. 7 tools, ~1KB context. |
-| [cli-microsoft365-mcp-server](https://github.com/ForITLLC/cli-microsoft365-mcp-server) | Full CLI for Microsoft 365 exposed as MCP server |
-| [ms-365-mcp-server](https://github.com/ForITLLC/ms-365-mcp-server) | Microsoft 365 interactions via MCP |
-| [auto-claude-mcp](https://github.com/ForITLLC/auto-claude-mcp) | Auto-Claude autonomous coding framework as MCP server |
-
-### Power Platform Connectors
-
-| Repository | Description |
-|------------|-------------|
-| [ForIT-Claude-Connector](https://github.com/ForITLLC/ForIT-Claude-Connector) | Power Automate connector for Anthropic's Claude API. Message batches, token counting, all models. |
-| [ForIT-Xero-Connector](https://github.com/ForITLLC/ForIT-Xero-Connector) | Power Automate connector for Xero accounting API |
-
-## Our Integration Philosophy
-
-**Connect everything. Automate intelligently. Keep humans in control.**
-
-1. **API-First** - Every system should expose clean APIs. We build custom connectors when vendors don't.
-2. **AI-Augmented** - Use Claude and other LLMs as productivity multipliers, not replacements.
-3. **Low-Code Where Possible** - Power Platform for rapid development, custom code only when necessary.
-4. **Aviation-Native** - Solutions built by people who understand AOCs, MELs, and ops control.
-
-## Tech Stack
-
-- **Cloud**: Microsoft Azure, Microsoft 365
-- **Integration**: Power Automate, Power Apps, Custom Connectors
-- **AI**: Claude (Anthropic), MCP servers
-- **Development**: Next.js, TypeScript, Python
-- **Data**: Azure SQL, Dataverse, SharePoint
-
-## Get In Touch
-
-- **Website**: [forit.io](https://www.forit.io)
-- **Email**: [info@forit.io](mailto:info@forit.io)
-- **Phone**: +1 888 834 9448
-- **Schedule**: [Book a consultation](https://outlook.office.com/book/ForIT@forit.io/)
-
----
-
-<p align="center">
-  <sub>Built with Claude Code • Aviation technology, simplified.</sub>
-</p>
+Found a problem in a project? Open an issue in its repository. For anything else, use the [contact page](https://www.forit.io/contact/).
